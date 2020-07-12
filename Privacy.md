@@ -1,0 +1,1 @@
+This extension does NOT collect and send any user data. All the operations on the images are done locally on the browser.

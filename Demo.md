@@ -1,5 +1,3 @@
-# Demo
-
 The website used in this demo is [**scroller/nsfw**](https://scrolller.com/nsfw), which randomly loads NSFW images. 
 
 When the extension is installed, the images in the page is changed to random images from Unsplash.
