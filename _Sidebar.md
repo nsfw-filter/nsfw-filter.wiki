@@ -1,6 +1,6 @@
 ![Banner](https://github.com/navendu-pottekkat/files/blob/master/nsfw-filter/toc.png)
 
-* [**Home**](https://github.com/navendu-pottekkat/nsfw-filter/wiki/Welcome-to-the-NSFW-Filter-wiki!)
+* [**Home**](https://github.com/navendu-pottekkat/nsfw-filter/wiki)
 * [**Demo**](https://github.com/navendu-pottekkat/nsfw-filter/wiki/Demo)
 * [**Installation**](https://github.com/navendu-pottekkat/nsfw-filter/wiki/Installation)
 * [**Usage**](https://github.com/navendu-pottekkat/nsfw-filter/wiki/Usage)
