@@ -13,9 +13,9 @@ Refer [**README.md**](https://github.com/navendu-pottekkat/nsfw-filter/blob/mast
 
 A Web extension that filters out NSFW images from websites.
 
-It uses TensorFlow JS- a Machine Learning framework- to check NSFW images when they are loaded. 
+It uses TensorFlow JS- a Machine Learning framework- to check for NSFW images when a web page is loaded. 
 
-If the loaded images contain NSFW content as predicted by the algorithm, it is replaced by a random image from Unsplash.
+If the loaded images contain NSFW content as predicted by the algorithm, they are hidden from the user.
 
 Model used- [**nsfwjs**](https://github.com/infinitered/nsfwjs) devoleped by [**Infinite Red, Inc.**](https://github.com/infinitered)
 
