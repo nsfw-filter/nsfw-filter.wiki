@@ -1,24 +1,22 @@
-<img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/navendu-pottekkat/nsfw-filter?include_prereleases&style=flat-square">
-<img alt="GitHub All Releases" src="https://img.shields.io/github/downloads/navendu-pottekkat/nsfw-filter/total?style=flat-square">
+These instructions are for **developers(and Chrome users**- since NSFW Filter is not available in the Chrome Webstore yet!).
 
-Currently NSFW Filter is in beta. So it is not yet released publicly in the store. Please follow the steps below to test the beta.
+You can download for use directly from [**addons.mozilla/nsfw-filter**](https://addons.mozilla.org/en-US/firefox/addon/nsfw-filter/).
 
 Clone this repository and navigate inside the project folder and install the dependencies by running:
 
 ```
-npm i
-
+npm ci
 ```
 
 After installing the dependencies, build the project by executing:
 
 ```
-npm run-script build
+npm run build
 ```
 
 ### Adding to Chrome
 
-After you have finished the Installation, open Google Chrome and open the Extension Management page by navigating to ```chrome://extensions``` or by opening Settings and clicking Extensions from the bottom left.
+After you have finished the [Installation](#installation), open Google Chrome and open the Extension Management page by navigating to ```chrome://extensions``` or by opening Settings and clicking Extensions from the bottom left.
 
 Enable Developer Mode by clicking the toggle switch next to Developer mode.
 
@@ -30,7 +28,9 @@ Voila! The extension is now installed and ready to be used!
 
 ### Adding to Firefox
 
-After finishing Installation, open Firefox and open the Debug Add-ons page by navigating to ```about:debugging#/runtime/this-firefox``` or by selecting it from Settings dropdown in the add-ons page.
+To install the developer version follow the steps below. To just use the extension download from [**addons.mozilla/nsfw-filter**](https://addons.mozilla.org/en-US/firefox/addon/nsfw-filter/)
+
+After finishing [Installation](#installation), open Firefox and open the Debug Add-ons page by navigating to ```about:debugging#/runtime/this-firefox``` or by selecting it from Settings dropdown in the add-ons page.
 
 Click Load Temporary Add-on and select the ```manifest.json``` file from the ```.../dist``` directory.
 
